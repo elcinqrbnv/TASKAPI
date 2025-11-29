@@ -1,0 +1,7 @@
+.card {
+  border-radius: 14px;
+  transition: 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
